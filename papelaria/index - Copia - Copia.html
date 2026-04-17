@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Copa do Mundo 2026</title>
+
+<link rel="stylesheet" href="style/style.css">
+
+</head>
+
+<body>
+
+<header>
+<nav>
+
+<div class="logo">Coreia do Sul</div>
+
+<div class="menu">
+<a href="index.com">Home</a>
+<a href="produtos.html">Contagem regressiva</a>
+<a href="promocoes.html">Grupos</a>
+<a href="img/">Coreia do sul</a>
+</div>
+<header>
+    <h1>🏆 Copa do Mundo 2026</h1>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#jogos">Jogos</a>
+      <a href="#estadios">Estádios</a>
+      <a href="#selecoes">Seleções</a>
+      <a href="#classificacao">Classificação</a>
+    </nav>
+  </header>
+  
+  <!-- INÍCIO -->
+  <section id="inicio">
+    <h2>Bem-vindo!</h2>
+    <p style="text-align:center;">Acompanhe todas as informações da Copa do Mundo 2026</p>
+  
+    <div class="card">
+      <h3>⏳ Contagem regressiva</h3>
+      <p id="contador"></p>
+    </div>
+  </section>
+  
+  <!-- JOGOS -->
+  <section id="jogos">
+    <h2>📅 Jogos</h2>
+    <table>
+      <tr>
+        <th>Data</th>
+        <th>Jogo</th>
+        <th>Estádio</th>
+      </tr>
+      <tr>
+        <td>12/06/2026</td>
+        <td>Brasil x França</td>
+        <td>MetLife Stadium</td>
+      </tr>
+      <tr>
+        <td>15/06/2026</td>
+        <td>Argentina x Alemanha</td>
+        <td>SoFi Stadium</td>
+      </tr>
+    </table>
+  </section>
+  
+  <!-- ESTÁDIOS -->
+  <section id="estadios">
+    <h2>🏟️ Estádios</h2>
+  
+    <div class="grid">
+      <div class="card">
+        <h3>MetLife Stadium</h3>
+        <p>Nova York - Final</p>
+        <p>Capacidade: 82.500</p>
+      </div>
+  
+      <div class="card">
+        <h3>Estadio Azteca</h3>
+        <p>Cidade do México - Abertura</p>
+        <p>Capacidade: 87.000</p>
+      </div>
+  
+      <div class="card">
+        <h3>SoFi Stadium</h3>
+        <p>Los Angeles</p>
+        <p>Capacidade: 70.000</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- SELEÇÕES -->
+  <section id="selecoes">
+    <h2>🌎 Seleções</h2>
+  
+    <div class="grid">
+      <div class="card">🇧🇷 Brasil</div>
+      <div class="card">🇦🇷 Argentina</div>
+      <div class="card">🇫🇷 França</div>
+      <div class="card">🇩🇪 Alemanha</div>
+    </div>
+  </section>
+  
+  <!-- CLASSIFICAÇÃO -->
+  <section id="classificacao">
+    <h2>📊 Classificação</h2>
+  
+    <table>
+      <tr>
+        <th>Seleção</th>
+        <th>Pontos</th>
+        <th>Vitórias</th>
+        <th>Saldo</th>
+      </tr>
+      <tr>
+        <td>Brasil</td>
+        <td>6</td>
+        <td>2</td>
+        <td>+3</td>
+      </tr>
+      <tr>
+        <td>França</td>
+        <td>3</td>
+        <td>1</td>
+        <td>+1</td>
+      </tr>
+    </table>
+  </section>
+  
+  <footer>
+    <p>© 2026 - Site da Copa do Mundo</p>
+  </footer>
+  
+  <script>
+  // CONTAGEM REGRESSIVA
+  var dataCopa = new Date("Jun 12, 2026 00:00:00").getTime();
+  
+  var x = setInterval(function() {
+    var agora = new Date().getTime();
+    var distancia = dataCopa - agora;
+  
+    var dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+    document.getElementById("contador").innerHTML = dias + " dias para a Copa!";
+  
+    if (distancia < 0) {
+      clearInterval(x);
+      document.getElementById("contador").innerHTML = "A Copa começou!";
+    }
+  }, 1000);
+  </script>
+  
+  </body>
+  </html>
